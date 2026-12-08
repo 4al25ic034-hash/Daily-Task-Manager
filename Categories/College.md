@@ -14,3 +14,4 @@ High – Important academic deadlines.
 Medium – Regular study activities.
 Low – Optional academic activities.
 - Submit college project reports on time.
+- Participate in college technical events.
