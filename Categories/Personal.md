@@ -13,3 +13,4 @@ Tasks related to personal activities and daily life.
 High – Important personal responsibilities.
 Medium – Regular daily activities.
 Low – Optional activities.
+- Maintain a healthy daily routine.
