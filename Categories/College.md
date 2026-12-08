@@ -13,3 +13,4 @@ Tasks related to academic activities.
 High – Important academic deadlines.
 Medium – Regular study activities.
 Low – Optional academic activities.
+- Submit college project reports on time.
